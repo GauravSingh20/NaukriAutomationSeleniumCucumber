@@ -1,0 +1,24 @@
+#env
+.env
+# Build output
+target/
+
+# Reports
+*.html
+*.xml
+*.lst
+
+# Compiled class files
+*.class
+
+# Screenshots and images
+/screenshots/
+*.png
+
+# IDE and OS files
+.DS_Store
+.idea/
+*.iml
+
+# Logs
+*.log

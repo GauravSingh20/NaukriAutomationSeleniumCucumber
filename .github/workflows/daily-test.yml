@@ -1,0 +1,21 @@
+name: Run Automation Tests Daily
+
+on:
+  schedule:
+    # Runs at 2:00 AM UTC every day
+    #- cron: '0 2 * * *'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+      - name: Build and run tests
+        run: mvn test
